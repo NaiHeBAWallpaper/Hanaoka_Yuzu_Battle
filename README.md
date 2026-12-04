@@ -1,3 +1,5 @@
+![Hanaoka Yuzu (Battle) wallpaper preview](assets/loading.jpg)
+
 # Hanaoka Yuzu (Battle)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
